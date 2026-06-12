@@ -1,0 +1,9 @@
+{
+  "name": "daolyn-e2e",
+  "version": "0.0.0",
+  "private": true,
+  "description": "@critical e2e suite for daolyn.com",
+  "devDependencies": {
+    "@playwright/test": "1.60.0"
+  }
+}
